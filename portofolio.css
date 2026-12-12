@@ -103,7 +103,7 @@ a:focus-visible, button:focus-visible { outline:3px solid currentColor; outline-
 .carousel.dragging { cursor:grabbing; scroll-snap-type:none; }
 .card { position:relative; flex:0 0 clamp(290px,19vw,270px); aspect-ratio:4/5; border-radius:18px; overflow:hidden; scroll-snap-align:start; transition:transform .3s ease; }
 .card:hover { transform:translateY(-4px); }
-.card-media { position:absolute; inset:0; background:var(--img,none) center/cover, linear-gradient(135deg,#12283D,#050B16); transition:transform .5s ease; }
+.card-media { position:absolute; inset:0; background:var(--img,none) center/cover, linear-gradient(135deg,var(--sv-bg),var(--ft-btn-text)); transition:transform .5s ease; }
 .card:hover .card-media { transform:scale(1.05); }
 .card-info { position:absolute; left:0; right:0; bottom:0; padding:14px 16px 16px; background:rgba(8,16,30,.45); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,.15); }
 .card-info h3 { font-size:19px; font-weight:600; }
@@ -164,8 +164,15 @@ a:focus-visible, button:focus-visible { outline:3px solid currentColor; outline-
   .service-card { min-height:320px; }
   .services-bottom, .footer-bottom { align-items:flex-start; flex-direction:column; gap:20px; }
   .site-footer { padding:70px 6% 25px; }
+  .carousel { padding:25px 6%; }
+  .projects-head { padding:5px 6%; }
   .footer-main { flex-direction:column; gap:55px; padding-bottom:50px; }
   .footer-brand { max-width:100%; }
+  .title .sh { 
+    font-size:clamp(26px,8vw,48px); 
+    color: var(--sv-label);
+}
+
 }
 @media (prefers-reduced-motion:reduce) {
   * { transition:none !important; scroll-behavior:auto !important; }
